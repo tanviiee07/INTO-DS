@@ -1,0 +1,7 @@
+{
+  "threshold": 9.79,
+  "accuracy": 0.827,
+  "precision": 0.429,
+  "recall": 1.0,
+  "always_stays_accuracy": 0.87
+}

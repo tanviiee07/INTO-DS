@@ -1,0 +1,8 @@
+{
+  "feature": "monthly_fee_inr * visits_last_30",
+  "direction": "below",
+  "threshold": 7575.75,
+  "train_f1": 0.906,
+  "test_f1": 0.65,
+  "midpoint_rule_test_f1": 0.651
+}
