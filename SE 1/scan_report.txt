@@ -1,0 +1,3 @@
+Bright pixel count: 29
+Bounding box: rows 4-10, columns 9-15
+FLAG
